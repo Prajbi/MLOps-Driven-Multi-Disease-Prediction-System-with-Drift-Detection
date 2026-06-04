@@ -1,0 +1,40 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment Variables
+.env
+.env.*
+
+# Dataset
+data/
+
+# MLflow
+mlruns/
+
+# DVC cache
+.dvc/cache/
+
+# Logs
+*.log
+logs/
+
+# Reports generated during runs
+reports/generated/
+artifacts/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
